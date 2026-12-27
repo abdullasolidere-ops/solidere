@@ -1,0 +1,1 @@
+{"name": "استعلام القوائم", "short_name": "القوائم", "start_url": "./", "display": "standalone", "lang": "ar", "dir": "rtl", "background_color": "#f4f6fa", "theme_color": "#102744", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
